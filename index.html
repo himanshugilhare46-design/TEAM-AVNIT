@@ -4,228 +4,271 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Christmas With Pramod Sir | Team Avnit</title>
+<title>Christmas Celebration | Team Avnit</title>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
 font-family:Poppins,sans-serif;
-background:#061b19;color:white;overflow-x:hidden;
+background:#061914;color:white;overflow-x:hidden;
 }
-:root{--gold:#f5cf79;--red:#c83d46;--green:#0d4939}
-.snow{position:fixed;top:-20px;color:white;pointer-events:none;z-index:20;animation:fall linear infinite}
-@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+:root{--gold:#f5d58b;--red:#d64b52;--green:#12563f}
 section{
-min-height:100vh;padding:75px 20px;
+min-height:100vh;padding:80px 20px;
 display:flex;flex-direction:column;
-justify-content:center;align-items:center;
-text-align:center;position:relative;overflow:hidden;
+align-items:center;justify-content:center;
+text-align:center;position:relative;
 }
 .hero{
-background:radial-gradient(ellipse at center,#155343 0%,#092a24 50%,#041413 100%);
+background:radial-gradient(circle at 50% 40%,#236347,#0b3025 55%,#041511);
 }
 .hero:before{
-content:"";position:absolute;inset:15px;
-border:1px solid #e7c16c55;pointer-events:none;
+content:"";position:absolute;inset:13px;
+border:1px solid #e5bd6855;pointer-events:none;
 }
-.kicker{letter-spacing:4px;color:var(--gold);font-size:12px;font-weight:700}
 h1,h2{font-family:'Playfair Display',serif}
-h1{font-size:clamp(45px,9vw,90px);color:var(--gold);line-height:1.1;text-shadow:0 0 35px #e7bd5d66}
-h2{font-size:clamp(30px,6vw,53px);color:var(--gold);margin-bottom:20px}
-p{line-height:1.9;color:#e4eee9}
-.tree{font-size:100px;animation:sway 3s infinite}
-@keyframes sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+h1{font-size:clamp(48px,10vw,100px);color:var(--gold);line-height:1.1;text-shadow:0 0 30px #e5bd68}
+h2{font-size:clamp(30px,6vw,52px);color:var(--gold);margin:15px 0}
+p{line-height:1.9;color:#e5eee8}
+.kicker{font-size:12px;letter-spacing:4px;color:var(--gold);font-weight:700}
+.tree{font-size:105px;animation:sway 3s infinite}
+@keyframes sway{50%{transform:rotate(7deg)}}
 button{
-border:1px solid var(--gold);padding:15px 30px;
-border-radius:50px;background:linear-gradient(120deg,#d5a644,#ffe8a9);
-color:#13251d;font-weight:800;font-size:14px;
-cursor:pointer;margin-top:25px;transition:.3s;
+background:linear-gradient(120deg,#d4a94e,#fff0bd);
+color:#13251b;border:0;border-radius:40px;
+padding:15px 28px;font-weight:800;cursor:pointer;
+margin:22px 5px;transition:.3s;
 }
-button:hover{transform:scale(1.08);box-shadow:0 0 30px #e8c46e}
-.sub{margin:20px 0;max-width:650px}
+button:hover{transform:scale(1.08);box-shadow:0 0 25px #e9c16b}
 .card{
-width:min(92%,700px);padding:30px 25px;
-border:1px solid #e9c66b55;border-radius:20px;
-background:linear-gradient(145deg,#ffffff12,#ffffff04);
-margin:14px auto;backdrop-filter:blur(8px);
-transition:.4s;animation:appear .8s both;
+width:min(92%,680px);padding:28px;margin:13px auto;
+border:1px solid #e5bd6866;border-radius:20px;
+background:#ffffff0c;backdrop-filter:blur(10px);
+transition:.4s;animation:fade .8s both;
 }
-.card:hover{transform:translateY(-8px);border-color:var(--gold)}
+.card:hover{transform:translateY(-8px);background:#ffffff18}
 .card h3{color:var(--gold);margin-bottom:12px}
 .card p{font-size:15px}
-@keyframes appear{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
-.red{color:#ff8585}.gold{color:var(--gold)}
-.green{color:#9be5bd}
-.quote{font-family:'Playfair Display',serif;font-size:24px;color:#ffe5a2}
-.big{font-size:80px}
+.red{color:#ff9999}
+.gold{color:var(--gold)}
+.green{color:#a3e5b7}
+.big{font-size:85px}
 .hidden{display:none!important}
-.gift{font-size:110px;cursor:pointer;transition:.4s;animation:bounce 2s infinite}
-@keyframes bounce{50%{transform:translateY(-12px)}}
-footer{padding:30px;background:#03110f;color:var(--gold);text-align:center}
-#finalMessage{margin-top:25px}
+.gift{font-size:115px;cursor:pointer;animation:bounce 2s infinite}
+@keyframes bounce{50%{transform:translateY(-15px)}}
+@keyframes fade{
+from{opacity:0;transform:translateY(35px)}
+to{opacity:1;transform:translateY(0)}
+}
+.snow{
+position:fixed;top:-20px;color:white;
+pointer-events:none;z-index:50;
+animation:fall linear forwards;
+}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+footer{padding:30px;background:#020e0b;text-align:center;color:var(--gold)}
 </style>
 </head>
+
 <body>
 
+<!-- WELCOME -->
 <section class="hero">
-<div class="kicker">✨ THE MOST WONDERFUL TIME OF THE YEAR ✨</div>
+<div class="kicker">A SPECIAL MESSAGE FOR A SPECIAL TEAM</div>
 <div class="tree">🎄</div>
-<p class="kicker">A SPECIAL CHRISTMAS EDITION</p>
-<h1>MERRY<br>CHRISTMAS!</h1>
+<p class="kicker">CHRISTMAS CELEBRATION 2026</p>
+<h1>MERRY<br>CHRISTMAS</h1>
 <h2 class="red">TEAM AVNIT ❤️</h2>
-<p class="sub">A little Christmas magic, a lot of laughter and a special message from someone who makes this team even more special.</p>
+
 <div class="card">
-<h3>🎅 GUESS WHO'S SENDING WISHES?</h3>
-<p class="quote">Not Santa... It's Your Own PRAMOD SIR! 😂</p>
+<h3>🎅 BREAKING NEWS!</h3>
+<p>Santa is taking a holiday this Christmas...</p>
+<p class="gold"><b>Because PRAMOD SIR has taken charge! 😂</b></p>
 </div>
-<button onclick="go('welcome')">OPEN YOUR CHRISTMAS SURPRISE 🎁</button>
+
+<p>Get ready for laughter, surprises and a little Christmas magic!</p>
+<button onclick="go('message')">ENTER THE CELEBRATION ✨</button>
 </section>
 
-<section id="welcome">
-<p class="kicker">A MESSAGE FROM THE HEART</p>
-<h2>Dear Team Avnit, ❤️</h2>
+<!-- MESSAGE -->
+<section id="message">
+<p class="kicker">FROM THE DESK OF PRAMOD SIR</p>
+<h2>Dear Team Avnit ❤️</h2>
 <div class="card">
 <p>
-Christmas is not just about gifts, decorations and celebrations.
-It's about people who make every day meaningful.
+Christmas is a celebration of happiness, togetherness and gratitude.
 <br><br>
-We have shared targets, challenges, deadlines, laughter and countless moments.
-And through it all, one thing remains special — our TEAM SPIRIT!
+And today, I want to celebrate something more special than any decoration or gift — OUR TEAM!
 <br><br>
-A big thank you to every member for your dedication,
-energy and contribution.
+Every effort matters. Every contribution counts.
+Every smile makes the workplace brighter.
 <br><br>
-Let's celebrate our achievements and make even more memories together!
+We may have different personalities, different working styles
+and sometimes different opinions 😂,
+but together we make Team Avnit special.
+<br><br>
+Thank you for your hard work, support and dedication.
+<br><br>
+Keep growing, keep smiling and keep making us proud!
 </p>
-<h3 class="gold">YOU ARE THE REAL CHRISTMAS GIFT! ❤️</h3>
+<h3>YOU ALL ARE SPECIAL! ❤️</h3>
 </div>
-<button onclick="go('office')">NEXT: OFFICE REALITY 😂</button>
+<button onclick="go('fun')">LET'S HAVE SOME FUN 😂</button>
 </section>
 
-<section id="office" style="background:radial-gradient(circle,#183b2c,#061b19)">
-<p class="kicker">EXCLUSIVE OFFICE EDITION</p>
-<h2>Christmas At CreditSea 😂</h2>
+<!-- FUNNY QUOTES -->
+<section id="fun" style="background:radial-gradient(circle,#174735,#061914)">
+<p class="kicker">CREDITSEA OFFICE SPECIAL</p>
+<h2>Santa's Office Diary 😂</h2>
 
 <div class="card">
-<h3>🎯 TARGET SPECIAL</h3>
-<p>"Santa bhi gift dene se pehle performance report check karta hai!" 🤣</p>
+<h3>🎯 TARGET WARRIORS</h3>
+<p>"Santa gifts baant raha hai aur hum targets complete kar rahe hain... priorities matter!" 😂</p>
 </div>
 <div class="card">
-<h3>☕ TEA BREAK LEGENDS</h3>
-<p>"Office ki asli productivity chai ke pehle nahi, chai ke baad aati hai!" 😂</p>
+<h3>📊 REPORTING SPECIAL</h3>
+<p>"Santa ke paas naughty list hai, aur office mein pending list!" 🤣</p>
 </div>
 <div class="card">
-<h3>📊 EXCEL WARRIORS</h3>
-<p>"Santa ke paas reindeer hain, hamare paas pending reports!" 😭</p>
+<h3>☕ CHAI LOVERS</h3>
+<p>"Christmas miracle tab hoga jab chai break kabhi khatam hi na ho!" ☕</p>
 </div>
 <div class="card">
-<h3>👑 PRAMOD SIR SPECIAL</h3>
-<p>"Santa saal mein ek baar aata hai... Sir ka follow-up kabhi bhi aa sakta hai!" 😂🎅</p>
+<h3>👑 PRAMOD SIR ALERT</h3>
+<p>"Santa saal mein ek baar aata hai... Pramod Sir ka message kabhi bhi aa sakta hai!" 😂</p>
 </div>
 <div class="card">
-<h3>🏆 TEAM AVNIT</h3>
-<p>"Hum perfect nahi hain... bas ek doosre ke saath perfectly crazy hain!" ❤️</p>
+<h3>❤️ TEAM AVNIT</h3>
+<p>"We don't just work together, we laugh together, grow together and win together!"</p>
 </div>
-<button onclick="go('awards')">UNLOCK FUNNY AWARDS 🏆</button>
+
+<button onclick="go('awards')">NEXT: SPECIAL AWARDS 🏆</button>
 </section>
 
+<!-- AWARDS -->
 <section id="awards">
-<p class="kicker">THE CHRISTMAS AWARDS 2026</p>
-<h2>And The Awards Go To... 🏆</h2>
-<div class="card"><h3>😂 The Office Comedian</h3><p>For making even Monday feel like Friday!</p></div>
-<div class="card"><h3>☕ The Chai Champion</h3><p>For surviving every challenge with a cup of chai!</p></div>
-<div class="card"><h3>⚡ The Target Terminator</h3><p>For never giving up on the numbers!</p></div>
-<div class="card"><h3>😎 The Silent Performer</h3><p>Less talking, more working!</p></div>
-<div class="card"><h3>❤️ The Team Player</h3><p>For always standing beside the team!</p></div>
-<p class="gold">Every member is a winner. No nominations, no arguments! 😂</p>
-<button onclick="go('sir')">A SPECIAL NOTE FROM SIR ❤️</button>
+<p class="kicker">CHRISTMAS AWARDS NIGHT</p>
+<h2>Team Avnit Awards 🏆</h2>
+
+<div class="card"><h3>😂 The Comedy King/Queen</h3><p>For making every serious moment funny!</p></div>
+<div class="card"><h3>☕ The Chai Champion</h3><p>For having an unbreakable relationship with chai!</p></div>
+<div class="card"><h3>⚡ The Target Machine</h3><p>For keeping the energy and performance high!</p></div>
+<div class="card"><h3>😎 The Cool Performer</h3><p>For staying calm even when everything is on fire!</p></div>
+<div class="card"><h3>❤️ The Team Supporter</h3><p>For always being there when the team needs support!</p></div>
+
+<p class="gold">No competition today. Everyone is a winner! ❤️</p>
+<button onclick="go('pramod')">A MESSAGE FROM SIR ❤️</button>
 </section>
 
-<section id="sir" class="hero">
-<p class="kicker">SOMETHING BEYOND TARGETS & DEADLINES</p>
-<div class="big">❤️</div>
-<h2>A Note From Pramod Sir</h2>
+<!-- SIR MESSAGE -->
+<section id="pramod" class="hero">
+<div class="big">🎅</div>
+<p class="kicker">A FEW WORDS FROM PRAMOD SIR</p>
+<h2>Beyond Targets & Deadlines</h2>
+
 <div class="card">
 <p>
 Dear Team,
 <br><br>
-Every achievement has a story behind it, and every successful story has a team.
+A successful team is built not just on performance,
+but on trust, dedication, teamwork and mutual respect.
 <br><br>
-I truly appreciate the efforts, dedication and commitment each one of you brings.
-There will always be challenges, but what matters is how we face them together.
+I appreciate every individual who contributes to our journey.
+Your efforts make a difference, and your presence makes this team stronger.
 <br><br>
-Keep learning, keep smiling, keep supporting each other and never stop growing.
+Let's continue supporting each other, learning from every challenge
+and celebrating every achievement.
 <br><br>
-Wishing you and your families a Christmas filled with happiness, peace, good health and prosperity.
+Wishing you and your families happiness, peace,
+good health and prosperity this Christmas.
 <br><br>
-Let's make the coming year even more successful!
+Let's make the coming year even more amazing!
 </p>
 <h3 class="gold">WITH BEST WISHES & APPRECIATION</h3>
-<h2 class="red">PRAMOD SIR</h2>
+<h1 style="font-size:55px">PRAMOD SIR</h1>
 </div>
-<button onclick="go('gift')">ONE LAST SURPRISE 🎁</button>
+
+<button onclick="go('gift')">UNLOCK YOUR GIFT 🎁</button>
 </section>
 
-<section id="gift" style="background:radial-gradient(circle,#174c3c,#061b19)">
-<p class="kicker">SANTA HAS ONE LAST MESSAGE...</p>
-<h2>Something Special For You!</h2>
-<p>Tap the gift and unlock your surprise.</p>
+<!-- GIFT -->
+<section id="gift" style="background:radial-gradient(circle,#20543b,#061914)">
+<p class="kicker">SANTA'S FINAL SURPRISE</p>
+<h2>One Gift. Unlimited Smiles! 🎁</h2>
+<p>Tap the gift to reveal your Christmas surprise.</p>
 <div class="gift" onclick="openGift()">🎁</div>
-<button onclick="openGift()">OPEN MY GIFT ✨</button>
+<button onclick="openGift()">OPEN YOUR GIFT ❤️</button>
 
-<div id="finalMessage" class="hidden">
-<h1 style="font-size:48px">HO HO HO! 🎅</h1>
-<h2 class="green">YOU ARE AWESOME!</h2>
+<div id="surprise" class="hidden">
+<div class="big">🎉✨🎊</div>
+<h1 style="font-size:48px">HO HO HO!</h1>
+<h2 class="green">THE REAL GIFT IS YOU!</h2>
+<div class="card">
 <p>
-Dear Team Avnit,<br>
-Keep shining, keep winning and keep spreading happiness!
+Dear Team Avnit,
 <br><br>
-Remember: Targets may change, deadlines may change...
-but our team memories will always stay special!
+May your days be filled with laughter,
+your work with success and your life with happiness.
+<br><br>
+Keep shining. Keep winning. Keep being AWESOME!
+<br><br>
+Thank you for being an incredible team.
 </p>
-<h2 class="gold">MERRY CHRISTMAS! ❤️</h2>
-<p>With Love, Respect & Best Wishes</p>
-<h2 class="red">PRAMOD SIR</h2>
+<h2 class="red">MERRY CHRISTMAS ❤️</h2>
+<h3>WITH LOVE – PRAMOD SIR</h3>
+</div>
 </div>
 </section>
 
 <footer>
-🎄 TEAM AVNIT × CREDITSEA 🎄<br><br>
-A Christmas Celebration From Pramod Sir ❤️<br>
-<small>Made with Love, Laughter & Christmas Magic | 2026</small>
+🎄 TEAM AVNIT × CREDITSEA 🎄
+<br><br>
+A Special Christmas Celebration
+<br>
+From Pramod Sir ❤️
+<br><br>
+© 2026 | Made with Love & Christmas Magic
 </footer>
 
 <script>
-function go(id){
-document.getElementById(id).scrollIntoView({behavior:'smooth'});
-}
-
-// Snowfall
-for(let i=0;i<75;i++){
+// Snow animation
+function snowfall(){
+for(let i=0;i<65;i++){
 let s=document.createElement('div');
 s.className='snow';
 s.innerHTML='❄';
 s.style.left=Math.random()*100+'vw';
 s.style.animationDuration=(5+Math.random()*9)+'s';
 s.style.animationDelay=Math.random()*8+'s';
-s.style.fontSize=(9+Math.random()*15)+'px';
+s.style.fontSize=(10+Math.random()*16)+'px';
 document.body.appendChild(s);
+setTimeout(()=>s.remove(),16000);
+}
+}
+snowfall();
+setInterval(snowfall,10000);
+
+// Navigation
+function go(id){
+document.getElementById(id).scrollIntoView({behavior:'smooth'});
 }
 
-// Gift reveal + confetti
+// Gift surprise
 function openGift(){
-let msg=document.getElementById('finalMessage');
-if(!msg.classList.contains('hidden'))return;
-msg.classList.remove('hidden');
-msg.scrollIntoView({behavior:'smooth',block:'center'});
+let box=document.getElementById('surprise');
+if(!box.classList.contains('hidden'))return;
+box.classList.remove('hidden');
+box.scrollIntoView({behavior:'smooth',block:'center'});
+
 for(let i=0;i<100;i++){
 let c=document.createElement('div');
 c.className='snow';
 c.innerHTML=['🎉','✨','❤️','🎊','⭐'][Math.floor(Math.random()*5)];
 c.style.left=Math.random()*100+'vw';
 c.style.animationDuration=(2+Math.random()*4)+'s';
-c.style.fontSize='24px';
+c.style.fontSize='25px';
 document.body.appendChild(c);
 setTimeout(()=>c.remove(),6000);
 }
